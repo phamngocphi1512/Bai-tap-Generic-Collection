@@ -1,0 +1,14 @@
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\bin\Debug\net10.0\Bai17timphantu.exe
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\bin\Debug\net10.0\Bai17timphantu.deps.json
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\bin\Debug\net10.0\Bai17timphantu.runtimeconfig.json
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\bin\Debug\net10.0\Bai17timphantu.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\bin\Debug\net10.0\Bai17timphantu.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.AssemblyInfoInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.AssemblyInfo.cs
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\refint\Bai17timphantu.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\Bai17timphantu.genruntimeconfig.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai17timphantu\Bai17timphantu\obj\Debug\net10.0\ref\Bai17timphantu.dll
