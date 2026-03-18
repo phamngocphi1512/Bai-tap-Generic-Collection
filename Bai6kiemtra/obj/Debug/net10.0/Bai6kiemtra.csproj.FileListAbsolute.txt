@@ -1,0 +1,14 @@
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\bin\Debug\net10.0\Bai6kiemtra.exe
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\bin\Debug\net10.0\Bai6kiemtra.deps.json
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\bin\Debug\net10.0\Bai6kiemtra.runtimeconfig.json
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\bin\Debug\net10.0\Bai6kiemtra.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\bin\Debug\net10.0\Bai6kiemtra.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.AssemblyInfoInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.AssemblyInfo.cs
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\refint\Bai6kiemtra.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\Bai6kiemtra.genruntimeconfig.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai6kiemtra\Bai6kiemtra\obj\Debug\net10.0\ref\Bai6kiemtra.dll
