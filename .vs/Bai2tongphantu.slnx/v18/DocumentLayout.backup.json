@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai2tongphantu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09F6984E-39CE-4B5B-B51C-CEF537532F31}|Bai2tongphantu\\Bai2tongphantu.csproj|c:\\users\\lenovo legion 5\\source\\repos\\bai2tongphantu\\bai2tongphantu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F6984E-39CE-4B5B-B51C-CEF537532F31}|Bai2tongphantu\\Bai2tongphantu.csproj|solutionrelative:bai2tongphantu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai2tongphantu\\Bai2tongphantu\\Program.cs",
+              "RelativeDocumentMoniker": "Bai2tongphantu\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai2tongphantu\\Bai2tongphantu\\Program.cs",
+              "RelativeToolTip": "Bai2tongphantu\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:53:43.117Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
