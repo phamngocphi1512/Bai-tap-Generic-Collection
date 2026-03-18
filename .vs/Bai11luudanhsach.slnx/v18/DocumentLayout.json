@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai11luudanhsach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83347663-8169-45E8-9DDA-839FE4416C31}|Bai11luudanhsach\\Bai11luudanhsach.csproj|c:\\users\\lenovo legion 5\\source\\repos\\bai11luudanhsach\\bai11luudanhsach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83347663-8169-45E8-9DDA-839FE4416C31}|Bai11luudanhsach\\Bai11luudanhsach.csproj|solutionrelative:bai11luudanhsach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai11luudanhsach\\Bai11luudanhsach\\Program.cs",
+              "RelativeDocumentMoniker": "Bai11luudanhsach\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\Bai11luudanhsach\\Bai11luudanhsach\\Program.cs",
+              "RelativeToolTip": "Bai11luudanhsach\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T15:06:27.438Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
