@@ -1,0 +1,14 @@
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\bin\Debug\net10.0\Bai15sudungdictionary.exe
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\bin\Debug\net10.0\Bai15sudungdictionary.deps.json
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\bin\Debug\net10.0\Bai15sudungdictionary.runtimeconfig.json
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\bin\Debug\net10.0\Bai15sudungdictionary.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\bin\Debug\net10.0\Bai15sudungdictionary.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.AssemblyInfoInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.AssemblyInfo.cs
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\refint\Bai15sudungdictionary.dll
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.pdb
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\Bai15sudungdictionary.genruntimeconfig.cache
+C:\Users\Lenovo Legion 5\source\repos\Bai15sudungdictionary\Bai15sudungdictionary\obj\Debug\net10.0\ref\Bai15sudungdictionary.dll
